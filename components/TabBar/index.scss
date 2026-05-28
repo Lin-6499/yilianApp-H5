@@ -1,0 +1,35 @@
+.tabbar-spacer {
+	height: calc(104rpx + env(safe-area-inset-bottom));
+}
+
+.content {
+	position: fixed;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	width: 100%;
+	z-index: 10;
+	box-sizing: border-box;
+
+	.tabber_box {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		background: #ffffff;
+		height: 104rpx;
+		padding-bottom: env(safe-area-inset-bottom);
+		box-sizing: border-box;
+
+		image {
+			width: 56rpx;
+			height: 56rpx;
+		}
+
+		.tabber_item {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			font-size: 28rpx;
+		}
+	}
+	}
